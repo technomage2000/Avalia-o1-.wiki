@@ -1,0 +1,7 @@
+Este é um programa utilizado como Avaliação 1 para a disciplina de Projeto e Desenvolvimento I, do curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas do Instituto Federal de São Paulo, campus Barretos.
+
+Para visualizar a documentação, consulte:
+
+* [Arquitetura](), para informações sobre a arquitetura utilizada no _software_;
+* [Tecnologias](), para informações sobre as tecnologias e as licenças dos _softwares_ utilizados;
+* [Documentação](), para visualização dos requisitos e demais informações sobre a documentação do sistema.
