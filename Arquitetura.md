@@ -1,0 +1,1 @@
+O software desenvolvido neste projeto possui apenas um componente, que funciona tanto como front-end quanto back-end, sendo um _software_ para área de trabalho a ser executado em ambiente Microsoft Windows, Linux e MAC IOS. Para mais informações sobre as tecnologias utilizadas, consulte [Tecnologias]().
