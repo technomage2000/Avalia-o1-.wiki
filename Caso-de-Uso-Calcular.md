@@ -1,6 +1,6 @@
 Este caso de uso ocorre quando o usuário deseja realizar o Calculo da Gasolina e do etanol
 
-Para maiores informações sobre o requisito, consulte o [RF01]()
+Para maiores informações sobre o requisito, consulte o [RF01](https://github.com/technomage2000/Avalia-o1-/wiki/RF01)
 
 ## Autores
 Usuário
