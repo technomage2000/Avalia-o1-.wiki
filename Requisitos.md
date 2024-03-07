@@ -3,7 +3,13 @@
 Descrevem funcionalidades do sistema.
 
 ## RF01 - Calcular
-Realiza o calculo do valor comparando a gasolina e o etanol para saber qual seria a melhor opção para o veículo. Consulte [Aqui]() para mais detalhes.
+Realiza o calculo do valor comparando a gasolina e o etanol para saber qual seria a melhor opção para o veículo. Consulte [aqui]() para mais detalhes.
+
+## RF02 - Editar
+Edita o valor do consumo de combustível e de etanol do veículo, alterando o percentual utilizado no calculo. Consulte [aqui]() para mais detalhes.
+
+## RF03 - Sair
+Retira o usuário do programa. Consulte [aqui]() para mais detalhes. 
 
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
